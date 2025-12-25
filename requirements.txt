@@ -1,0 +1,6 @@
+google-generativeai
+python-dotenv
+pillow
+PyQt6
+mss
+supabase

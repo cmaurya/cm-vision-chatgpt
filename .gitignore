@@ -1,0 +1,52 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.Python
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# ======================
+# Environment / Secrets
+# ======================
+.env
+.env.*
+*.key
+*.pem
+
+# ======================
+# Screenshots & runtime data
+# ======================
+screenshots/
+chat_logs/
+memory/
+data/
+
+# ======================
+# Build artifacts
+# ======================
+build/
+dist/
+*.spec
+
+# ======================
+# IDE / OS
+# ======================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ======================
+# Temporary / cache
+# ======================
+.cache/
+tmp/
